@@ -1,0 +1,3 @@
+# Real secrets (API key, Voice Monkey token, MACs) - copy config.example.json to config.json
+config.json
+*.log

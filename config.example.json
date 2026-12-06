@@ -1,0 +1,15 @@
+{
+  "UnifiHost": "192.168.1.1",
+  "UnifiApiKey": "YOUR-UNIFI-API-KEY",
+  "VoiceMonkeyToken": "YOUR-VOICE-MONKEY-TOKEN",
+  "VoiceMonkeyDevice": "your-echo-device-id",
+  "Voice": "",
+  "Chime": "",
+  "PollSeconds": 30,
+  "AwayMinutes": 10,
+  "QuietStart": "22:30",
+  "QuietEnd": "06:30",
+  "People": [
+    { "Name": "Name", "Mac": "aa:bb:cc:dd:ee:ff", "Message": "Welcome home!" }
+  ]
+}
